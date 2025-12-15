@@ -1,0 +1,58 @@
+.image-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: thin solid;
+    overflow: hidden;
+}
+.image-box img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+}
+.image-side img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.hero3 {
+    font-size: 14px;
+}
+.hola {
+    background-color: rgb(252, 251, 250);
+}
+.hello {
+    padding-top: 100px;
+}
+.welcom {
+    padding: 70px;
+}
+.button1 {
+    border-radius: 10px;
+    width: 180px;
+    color: white;
+    background-color: black;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    display: flex;
+}
+.icon1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.phantom {
+    background-color: skyblue;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 40px;
+}
+.hero4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.park {
+    background-color: rgb(250, 249, 248);
+}
